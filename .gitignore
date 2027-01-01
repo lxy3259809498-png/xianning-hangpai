@@ -1,0 +1,14 @@
+# Godot & Blender temporary files
+.godot/
+*.import.tmp
+*.blend1
+*.blend2
+*.tmp
+*.log
+*.err
+*.pid
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
